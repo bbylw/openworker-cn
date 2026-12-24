@@ -4,8 +4,10 @@ import { Hero } from "./components/Hero";
 import { WorkspaceShowcase } from "./components/WorkspaceShowcase";
 import { Features } from "./components/Features";
 import { Architecture } from "./components/Architecture";
+import { Governance } from "./components/Governance";
 import { WorkflowSimulator } from "./components/WorkflowSimulator";
 import { ModelEcosystem } from "./components/ModelEcosystem";
+import { SdkSection } from "./components/SdkSection";
 import { PrivacySection } from "./components/PrivacySection";
 import { DeveloperGuide } from "./components/DeveloperGuide";
 import { DownloadSection } from "./components/DownloadSection";
@@ -45,8 +47,10 @@ export const App: React.FC = () => {
         <WorkspaceShowcase />
         <Features />
         <Architecture />
+        <Governance />
         <WorkflowSimulator />
         <ModelEcosystem />
+        <SdkSection />
         <PrivacySection />
         <DeveloperGuide />
         <DownloadSection />

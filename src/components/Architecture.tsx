@@ -13,7 +13,7 @@ export const Architecture: React.FC = () => {
           </div>
           <h2 className="section-headline">极简优雅的分层架构与闭环流程</h2>
           <p className="section-subline">
-            基于 Andrew Ng 团队开源的 aisuite 智能体内核构建。从本地 GUI 外壳到本地 Python 引擎，所有数据流均受控于你的机器。
+            桌面应用由 Tauri 外壳监管一个基于 aisuite 的本地 Python 引擎；如果你要构建自己的应用，harness SDK 提供独立的 Rust 引擎。所有数据流都在你的机器上。
           </p>
         </div>
 
@@ -100,6 +100,9 @@ export const Architecture: React.FC = () => {
               <div style={{ fontSize: "0.78rem", color: "var(--text-secondary)", marginTop: "4px" }}>
                 基于 <strong>aisuite</strong> 内核 · 智能体引擎 · 工具调度 · MCP 客户端 · 本地记忆
               </div>
+              <div style={{ fontSize: "0.72rem", color: "var(--text-muted)", marginTop: "6px", fontFamily: "var(--font-mono)" }}>
+                自建应用可改用 harness SDK 的 Rust 引擎
+              </div>
             </div>
 
             <div style={{ textAlign: "center", color: "var(--text-muted)", fontFamily: "var(--font-mono)", fontSize: "0.72rem" }}>
@@ -120,8 +123,8 @@ export const Architecture: React.FC = () => {
               </div>
               <div className="arch-node">
                 <Cpu size={20} color="var(--steel)" style={{ marginBottom: "4px" }} />
-                <div style={{ fontWeight: 600, fontSize: "0.82rem" }}>任意大模型</div>
-                <div style={{ fontSize: "0.68rem", color: "var(--text-muted)", fontFamily: "var(--font-mono)" }}>DeepSeek/Claude/Ollama</div>
+                <div style={{ fontWeight: 600, fontSize: "0.82rem" }}>任意模型</div>
+                <div style={{ fontSize: "0.68rem", color: "var(--text-muted)", fontFamily: "var(--font-mono)" }}>云端 / 本地服务</div>
               </div>
             </div>
 
@@ -141,7 +144,7 @@ export const Architecture: React.FC = () => {
             >
               <Lock size={15} color="var(--amber)" style={{ flexShrink: 0 }} />
               <span>
-                <strong>数据安全边界：</strong> 对话历史、连接器令牌与大模型 API Key 均存放于系统本地安全密钥库，零中间商截留。
+                <strong>执行边界：</strong> 对话记录、连接器令牌与模型 Key 保存在本地密钥库；受支持的命令与文件操作可以跑在 NVIDIA OpenShell 沙箱里，智能体循环与密钥留在墙外。
               </span>
             </div>
           </div>

@@ -25,15 +25,18 @@ cd openworker
 bash packaging/setup_dev_env.sh
 
 # 3. 启动本地智能体服务端 (Python)
-.venv/bin/openworker-server --cwd ~/some/project --port 8765
+.venv/bin/python -m coworker.server.run --cwd ~/some/project --port 8765
 
-# 4. 在新终端启动 GUI (React 前端)
+# 4. 在新终端启动界面 (React 前端)
 cd surfaces/gui
 npm install
 npm run dev
 
 # (可选) 若启动完整 Tauri 原生桌面应用：
-npm run tauri dev`;
+npm run tauri dev
+
+# (可选) 在你自己的应用里接入 harness SDK：
+npm install @openworkerai/harness-sdk`;
     } else {
       return `# 1. 克隆代码仓库
 git clone https://github.com/andrewyng/openworker
@@ -43,15 +46,18 @@ cd openworker
 bash packaging/setup_dev_env.sh
 
 # 3. 启动本地智能体服务端 (Windows PowerShell / CMD)
-.venv\\Scripts\\openworker-server.exe --cwd C:\\some\\project --port 8765
+.venv\\Scripts\\python -m coworker.server.run --cwd C:\\some\\project --port 8765
 
-# 4. 在新终端启动 GUI 界面
+# 4. 在新终端启动界面
 cd surfaces/gui
 npm install
 npm run dev
 
 # (可选) 启动完整 Tauri 原生桌面窗口：
-npm run tauri dev`;
+npm run tauri dev
+
+# (可选) 在你自己的应用里接入 harness SDK：
+npm install @openworkerai/harness-sdk`;
     }
   };
 
@@ -71,7 +77,7 @@ npm run tauri dev`;
           </div>
           <h2 className="section-headline">从源码运行与二次开发</h2>
           <p className="section-subline">
-            OpenWorker 拥有清晰解耦的模块化结构。前置依赖：Python 3.10+、Node 20+ 以及（用于桌面外壳）通过 rustup 安装的 Rust 工具链。
+            桌面应用与 harness SDK 分属两套引擎，仓库结构清晰。前置依赖：Python 3.10+、Node 20+ 以及（用于桌面外壳）通过 rustup 安装的 Rust 工具链。
           </p>
         </div>
 
@@ -207,7 +213,7 @@ npm run tauri dev`;
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "6px" }}>
               <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.15rem" }}>
-                基于 aisuite 深度构建
+                基于 aisuite 构建
               </h4>
               <a
                 href="https://github.com/andrewyng/aisuite"
@@ -226,7 +232,7 @@ npm run tauri dev`;
               </a>
             </div>
             <p style={{ fontSize: "0.85rem", color: "var(--text-secondary)", lineHeight: "1.6" }}>
-              OpenWorker 的引擎基于 Andrew Ng 团队开发的 <strong>aisuite</strong> 构建。aisuite 是一个轻量级 Python 框架，提供了跨 LLM 提供商统一的补全调用标准，并内置工具集与 MCP 智能体调度。OpenWorker 最初在 aisuite 仓库内孵化，现在作为完整的开源 AI 同事桌面应用独立发展。
+              桌面应用的引擎基于 Andrew Ng 团队开发的 <strong>aisuite</strong> 构建。aisuite 是一个轻量级 Python 框架，提供跨 LLM 提供商的统一补全调用标准，并内置工具集与 MCP 智能体层。OpenWorker 最初在 aisuite 仓库内孵化，现在独立发展；你构建自己的应用时，也可以选择 harness SDK 提供的 Rust 引擎。
             </p>
           </div>
         </div>

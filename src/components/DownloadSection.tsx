@@ -14,7 +14,7 @@ export const DownloadSection: React.FC = () => {
           </div>
           <h2 className="section-headline">下载 OpenWorker 桌面客户端</h2>
           <p className="section-subline">
-            支持 macOS Apple 芯片与 Windows 10/11 x64。打开应用，添加一个大模型 API Key（或直接指向本地 Ollama），即刻开启专属 AI 同事协助。
+            支持 macOS Apple 芯片与 Windows 10/11 x64。打开应用，添加一个模型 Key（或指向本机的 Ollama、llama.cpp、LM Studio、vLLM），然后提出一个真实的需求。
           </p>
         </div>
 
@@ -44,7 +44,7 @@ export const DownloadSection: React.FC = () => {
             </a>
 
             <div style={{ fontSize: "0.76rem", color: "var(--text-muted)", textAlign: "center" }}>
-              适用 M1 / M2 / M3 / M4 系列 Apple 芯片 Mac 设备，支持静默自动升级。
+              macOS 12 及以上，支持自动更新；Windows 安装包暂未代码签名。
             </div>
           </div>
 
@@ -107,9 +107,9 @@ export const DownloadSection: React.FC = () => {
           }}
         >
           {[
-            { num: "01", color: "var(--amber-bright)", bg: "var(--amber-bg)", title: "安装并打开应用", desc: "双击运行安装包，无需复杂依赖，应用自动完成本地环境初始化。" },
-            { num: "02", color: "var(--teal-bright)", bg: "var(--teal-bg)", title: "接入你信任的大模型", desc: "填入 DeepSeek, OpenAI, Claude Key 或直接一键连接本机 Ollama 离线运行。" },
-            { num: "03", color: "var(--steel)", bg: "var(--steel-bg)", title: "提出真实业务需求", desc: "“准备客户简报”“理顺日历”“起草周报”，享受真正的成果交付。" },
+            { num: "01", color: "var(--amber-bright)", bg: "var(--amber-bg)", title: "安装并打开应用", desc: "双击运行安装包，无需额外依赖，应用会自行完成本地环境初始化。" },
+            { num: "02", color: "var(--teal-bright)", bg: "var(--teal-bg)", title: "接入你信任的模型", desc: "在「设置 · 模型与密钥」里填入任意提供商的 Key，或连上本机运行的模型服务。" },
+            { num: "03", color: "var(--steel)", bg: "var(--steel-bg)", title: "提出真实的工作需求", desc: "“整理这份客户简报”“理顺日历”“起草周报”，拿到的是完成的工作。" },
           ].map((step, i) => (
             <div key={i} style={{ display: "flex", gap: "12px", alignItems: "flex-start" }}>
               <div

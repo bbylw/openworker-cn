@@ -16,14 +16,15 @@ export const Hero: React.FC = () => {
             </div>
 
             <h1 className="hero-title reveal" style={{ animationDelay: "0.08s" }}>
-              能帮你完成日常任务的
+              {HERO_DATA.title}
               <br />
               <span className="hero-title-accent shimmer-text">{HERO_DATA.titleHighlight}</span>
             </h1>
 
             <p className="hero-lead reveal" style={{ animationDelay: "0.16s" }}>
-              OpenWorker 驻留在你的本地桌面，交付的是<strong>已完成的真实成果</strong>而非仅仅聊天。
-              本地优先，自带任意大模型或 <strong>Ollama 离线运行</strong>，无缝连接 25+ 款日常生产力工具。
+              OpenWorker 驻留在你的桌面，交付的是<strong>已完成的工作</strong>而非仅仅聊天。
+              自带云模型或用 <strong>Ollama、llama.cpp、vLLM 本地运行</strong>，连接 25+ 款日常工具；
+              想自己造产品，就用 <strong>harness SDK</strong> 接入同一套智能体能力。
             </p>
 
             <div className="hero-cta reveal" style={{ animationDelay: "0.24s" }}>
@@ -37,9 +38,9 @@ export const Hero: React.FC = () => {
                 <span>下载 Windows</span>
               </a>
 
-              <a href="#simulator" className="btn btn-outline">
+              <a href="#sdk" className="btn btn-outline">
                 <Sparkles size={16} />
-                <span>实战演练</span>
+                <span>开发者 SDK</span>
               </a>
             </div>
 
@@ -74,12 +75,12 @@ export const Hero: React.FC = () => {
                 <div className="hero-card-row">
                   <Cpu size={15} color="var(--teal-bright)" />
                   <span className="hero-card-label">Active Model</span>
-                  <span className="hero-card-value">DeepSeek-R1</span>
+                  <span className="hero-card-value">OpenAI / Ollama</span>
                 </div>
                 <div className="hero-card-row">
                   <Plug size={15} color="var(--amber-bright)" />
                   <span className="hero-card-label">Tool Protocol</span>
-                  <span className="hero-card-value">MCP 1.2</span>
+                  <span className="hero-card-value">MCP tools</span>
                 </div>
                 <div className="hero-card-row">
                   <ShieldCheck size={15} color="var(--teal-bright)" />

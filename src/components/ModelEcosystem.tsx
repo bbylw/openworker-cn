@@ -23,10 +23,10 @@ export const ModelEcosystem: React.FC = () => {
 
   const filterOptions = [
     { label: "全部模型", value: "all" },
+    { label: "国际前沿", value: "international" },
     { label: "国内前沿", value: "domestic" },
-    { label: "国际顶尖", value: "international" },
-    { label: "本地离线", value: "local" },
-    { label: "开源权重", value: "opensource" },
+    { label: "开源与聚合", value: "opensource" },
+    { label: "自有硬件", value: "local" },
   ];
 
   const filteredProviders = MODEL_PROVIDERS.filter((p) => {
@@ -65,8 +65,8 @@ export const ModelEcosystem: React.FC = () => {
           </div>
           <h2 className="section-headline">BYOM 自带模型生态</h2>
           <p className="section-subline">
-            模型的使用权 100% 归你所有：选择你喜欢的提供商、粘贴 API Key，随时随地自由切换。
-            支持闭源前沿模型、国内大模型、开源权重平台，以及通过 Ollama 在你的电脑上完全离线运行。
+            模型的使用权归你所有：选择提供商、粘贴 Key，随时切换。云端前沿模型、开源权重与聚合服务，
+            以及跑在你自己硬件上的本地推理服务，都可以在「设置 · 模型与密钥」里接入。
           </p>
         </div>
 
@@ -167,10 +167,10 @@ export const ModelEcosystem: React.FC = () => {
           <Key size={24} color="var(--amber)" style={{ flexShrink: 0 }} />
           <div>
             <div style={{ fontWeight: 600, fontSize: "0.9rem", marginBottom: "3px" }}>
-              API Key 安全直连机制
+              密钥本地存放，直连提供商
             </div>
             <div style={{ fontSize: "0.82rem", color: "var(--text-secondary)" }}>
-              你所输入的 API Key 直接加密保存在你的本地操作系统 Keychain / 密钥管理器中。每次调用直接向对应大模型服务商 API 发送请求，绝不经过任何代理服务器留存。
+              你输入的 Key 保存在本机操作系统的安全密钥库里，请求直接发往对应服务商。Azure OpenAI 用自己的资源地址与部署名；其他 OpenAI 兼容服务（网关、代理或未列出的厂商）填上名称、地址与 Key 就能成为独立提供商，模型按「前缀:模型 ID」选择。
             </div>
           </div>
         </div>

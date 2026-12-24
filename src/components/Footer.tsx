@@ -130,7 +130,7 @@ export const Footer: React.FC = () => {
                 </span>
               </div>
               <p style={{ fontSize: "0.85rem", color: "var(--text-muted)", maxWidth: "320px", lineHeight: "1.6" }}>
-                开源的本地优先 AI 同事，驻留在你的桌面，交付真正已完成的真实成果而非聊天。
+                开源的本地优先 AI 同事桌面应用，交付已完成的工作；harness SDK 让你的应用也具备同一套智能体能力。
               </p>
               <div style={{ marginTop: "16px", display: "flex", gap: "8px" }}>
                 <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.68rem", padding: "3px 8px", borderRadius: "var(--r-xs)", background: "var(--bg-elevated)", border: "1px solid var(--border-hair)" }}>
@@ -163,8 +163,9 @@ export const Footer: React.FC = () => {
               </h4>
               <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.85rem" }}>
                 <li><a href="#how-it-works" className="footer-link">分层架构图解</a></li>
+                <li><a href="#governance" className="footer-link">治理、审计与沙箱</a></li>
                 <li><a href="#models" className="footer-link">BYOM 模型生态</a></li>
-                <li><a href="#models" className="footer-link">Ollama 本地离线部署</a></li>
+                <li><a href="#models" className="footer-link">Ollama 与本地模型服务</a></li>
                 <li><a href="#privacy" className="footer-link">本地隐私安全体系</a></li>
                 <li>
                   <a href="https://github.com/andrewyng/aisuite" target="_blank" rel="noopener noreferrer" className="footer-link" style={{ display: "inline-flex", alignItems: "center", gap: "4px" }}>
@@ -181,6 +182,7 @@ export const Footer: React.FC = () => {
                 开发与下载
               </h4>
               <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.85rem" }}>
+                <li><a href="#sdk" className="footer-link">开发者 harness SDK</a></li>
                 <li><a href="#developers" className="footer-link">从源码运行</a></li>
                 <li><a href="#download" className="footer-link">客户端安装包</a></li>
                 <li><a href={HERO_DATA.githubUrl} target="_blank" rel="noopener noreferrer" className="footer-link">GitHub 仓库</a></li>

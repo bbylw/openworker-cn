@@ -1,6 +1,6 @@
 import { rm, cp } from "node:fs/promises";
 
-console.log("🚀 Building OpenWorker Chinese site with native Bun...");
+console.log("🚀 Building OpenWorker site with native Bun...");
 
 try {
   await rm("./dist", { recursive: true, force: true });

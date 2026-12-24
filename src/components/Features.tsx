@@ -22,6 +22,7 @@ export const Features: React.FC = () => {
     { name: "Jira", cat: "dev", desc: "Sprint/Backlog" },
     { name: "Linear", cat: "dev", desc: "Issue Tracking" },
     { name: "Local Files & Terminal", cat: "dev", desc: "Bash/Read/Write" },
+    { name: "OpenShell Sandbox", cat: "dev", desc: "隔离的命令执行" },
     { name: "MCP Protocol", cat: "dev", desc: "Model Context Protocol" },
     { name: "Slack", cat: "comm", desc: "Channels/Threads" },
     { name: "Gmail", cat: "comm", desc: "Mail Drafts/Search" },
@@ -137,7 +138,7 @@ export const Features: React.FC = () => {
               </div>
               <h3 className="bento-title">行动前先询问</h3>
               <p className="bento-desc">
-                写入文件、外发消息与 Shell 命令必须经你批准。无人值守运行时会自动将敏感请求暂存至待办收件箱。
+                写入文件、外发消息与 shell 命令默认需要你批准；无人值守运行会把请求暂存到收件箱。每次工具调用都记录审批来源，随时回看是谁放行的。
               </p>
             </div>
 

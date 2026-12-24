@@ -5,7 +5,7 @@ import { existsSync } from "node:fs";
 const PORT = Number(process.env.PORT || 3000);
 const IS_PROD = process.env.NODE_ENV === "production";
 
-console.log(`⚡ [Native Bun Server] Running OpenWorker Chinese Site at http://localhost:${PORT} (Mode: ${IS_PROD ? "Production" : "Development"})`);
+console.log(`⚡ [Native Bun Server] Running OpenWorker site at http://localhost:${PORT} (Mode: ${IS_PROD ? "Production" : "Development"})`);
 
 serve({
   port: PORT,

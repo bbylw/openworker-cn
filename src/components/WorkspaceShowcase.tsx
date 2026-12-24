@@ -36,13 +36,13 @@ export const WorkspaceShowcase: React.FC = () => {
         docPreview: [
           "# OpenWorker v2.4 客户交付简报",
           "📊 核心指标：Sprint 目标达成率 90%，共解决 18 个用户反馈事项",
-          "✨ 主要新特性：新增 DeepSeek-R1 本地推理加速支持、MCP 协议 1.2 规范",
+          "✨ 主要新特性：本地模型服务支持 llama.cpp 与 vLLM、MCP 工具接入",
           "🛡 安全补丁：修复了侧车端口认证的边缘 Case",
           "📁 附件报告已落地至本地: ~/Reports/v2.4_Client_Briefing.pdf",
         ],
         diffPreview: [
           "+ feat(engine): add deepseek-r1 native reasoning token stream",
-          "+ feat(mcp): support MCP 1.2 tools declaration schema",
+          "+ feat(mcp): expose MCP tools declaration to the agent loop",
           "- fix(auth): deprecated legacy plain-text token fallback",
           "+ fix(auth): use OS-native keyring for credential storage",
         ],
@@ -64,7 +64,7 @@ export const WorkspaceShowcase: React.FC = () => {
       steps: [
         { tool: "Google Calendar", action: "扫描本周 24 场会议日程并统计耗时", done: true },
         { tool: "Gmail Connector", action: "检索 7 封对外关键答复提炼进展", done: true },
-        { tool: "Smart Scheduler", action: "向组织人发送会议改期提议 (周二 14:00 → 周三 10:00)", done: false },
+        { tool: "Smart Scheduler", action: "向组织人发送会议改期提议 (周二 14:00 改为 周三 10:00)", done: false },
       ],
       requiresApproval: true,
       approvalDetails: {
@@ -184,11 +184,11 @@ export const WorkspaceShowcase: React.FC = () => {
                 <div className="ws-env">
                   <div className="ws-env-row">
                     <span>Active Model</span>
-                    <span style={{ color: "var(--teal-bright)" }}>DeepSeek-R1</span>
+                    <span style={{ color: "var(--teal-bright)" }}>OpenAI / Ollama</span>
                   </div>
                   <div className="ws-env-row">
                     <span>Tool Protocol</span>
-                    <span style={{ color: "var(--amber-bright)" }}>MCP 1.2</span>
+                    <span style={{ color: "var(--amber-bright)" }}>MCP tools</span>
                   </div>
                   <div className="ws-env-row">
                     <span>Storage Mode</span>
