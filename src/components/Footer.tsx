@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Bot, MessageSquare, GitPullRequest, ExternalLink, ChevronDown } from "lucide-react";
+import { Bot, MessageSquare, GitPullRequest, ExternalLink, ChevronDown, Download } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";
 import { FAQS, HERO_DATA } from "../data/content";
 
@@ -120,7 +120,7 @@ export const Footer: React.FC = () => {
         <div className="container">
           <div className="footer-grid">
             {/* Brand */}
-            <div>
+            <div className="footer-brand">
               <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
                 <div className="nav-logo-mark">
                   <Bot size={16} />
@@ -129,10 +129,10 @@ export const Footer: React.FC = () => {
                   OpenWorker
                 </span>
               </div>
-              <p style={{ fontSize: "0.85rem", color: "var(--text-muted)", maxWidth: "320px", lineHeight: "1.6" }}>
+              <p className="footer-desc">
                 开源的本地优先 AI 同事桌面应用，交付已完成的工作；harness SDK 让你的应用也具备同一套智能体能力。
               </p>
-              <div style={{ marginTop: "16px", display: "flex", gap: "8px" }}>
+              <div className="footer-badges">
                 <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.68rem", padding: "3px 8px", borderRadius: "var(--r-xs)", background: "var(--bg-elevated)", border: "1px solid var(--border-hair)" }}>
                   MIT License
                 </span>
@@ -140,14 +140,25 @@ export const Footer: React.FC = () => {
                   Beta Release
                 </span>
               </div>
+
+              <div className="footer-actions">
+                <a href="#download" className="btn btn-amber">
+                  <Download size={15} />
+                  <span>下载客户端</span>
+                </a>
+                <a href={HERO_DATA.githubUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+                  <GithubIcon size={15} />
+                  <span>GitHub</span>
+                </a>
+              </div>
             </div>
 
             {/* Links 1 */}
-            <div>
-              <h4 style={{ fontFamily: "var(--font-mono)", fontSize: "0.75rem", color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "14px" }}>
-                功能特性
+            <div className="footer-group">
+              <h4 className="footer-group-title">
+                产品
               </h4>
-              <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.85rem" }}>
+              <ul className="footer-links">
                 <li><a href="#features" className="footer-link">真实交付物</a></li>
                 <li><a href="#features" className="footer-link">Slack 协作</a></li>
                 <li><a href="#features" className="footer-link">25+ 工具集成 & MCP</a></li>
@@ -157,11 +168,11 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Links 2 */}
-            <div>
-              <h4 style={{ fontFamily: "var(--font-mono)", fontSize: "0.75rem", color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "14px" }}>
-                架构与生态
+            <div className="footer-group">
+              <h4 className="footer-group-title">
+                资源
               </h4>
-              <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.85rem" }}>
+              <ul className="footer-links">
                 <li><a href="#how-it-works" className="footer-link">分层架构图解</a></li>
                 <li><a href="#governance" className="footer-link">治理、审计与沙箱</a></li>
                 <li><a href="#models" className="footer-link">BYOM 模型生态</a></li>
@@ -177,11 +188,11 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Links 3 */}
-            <div>
-              <h4 style={{ fontFamily: "var(--font-mono)", fontSize: "0.75rem", color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "14px" }}>
-                开发与下载
+            <div className="footer-group">
+              <h4 className="footer-group-title">
+                开发者与社区
               </h4>
-              <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.85rem" }}>
+              <ul className="footer-links">
                 <li><a href="#sdk" className="footer-link">开发者 harness SDK</a></li>
                 <li><a href="#developers" className="footer-link">从源码运行</a></li>
                 <li><a href="#download" className="footer-link">客户端安装包</a></li>
@@ -191,24 +202,33 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          <div
-            style={{
-              borderTop: "1px solid var(--border-hair)",
-              paddingTop: "20px",
-              display: "flex",
-              justifyContent: "space-between",
-              alignItems: "center",
-              fontSize: "0.78rem",
-              color: "var(--text-muted)",
-              flexWrap: "wrap",
-              gap: "10px",
-            }}
-          >
-            <div>
-              © {new Date().getFullYear()} OpenWorker Contributors. 基于 MIT 协议开源。
+          <div className="footer-bottom">
+            <div className="footer-copy">
+              <span className="footer-copy-full">© {new Date().getFullYear()} OpenWorker Contributors. 基于 MIT 协议开源。</span>
+              <span className="footer-copy-short">© {new Date().getFullYear()} OpenWorker · MIT</span>
             </div>
-            <div style={{ fontFamily: "var(--font-mono)", color: "var(--amber)" }}>
+            <div style={{ fontFamily: "var(--font-mono)", color: "var(--amber)" }} className="footer-powered">
               ⚡ Powered by React 19 & Bun
+            </div>
+            <div className="footer-social">
+              <a
+                href={HERO_DATA.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub 仓库"
+                title="GitHub 仓库"
+              >
+                <GithubIcon size={16} />
+              </a>
+              <a
+                href={HERO_DATA.issuesUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="问题与反馈"
+                title="问题与反馈"
+              >
+                <MessageSquare size={16} />
+              </a>
             </div>
           </div>
         </div>
