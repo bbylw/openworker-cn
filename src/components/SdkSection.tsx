@@ -122,14 +122,18 @@ export const SdkSection: React.FC = () => {
 
           <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
             <code
+              className="sdk-install"
               style={{
                 fontFamily: "var(--font-mono)",
                 fontSize: "0.8rem",
                 background: "var(--bg-code)",
                 border: "1px solid var(--border-hair)",
-                padding: "8px 14px",
+                padding: "10px 14px",
                 borderRadius: "var(--r-xs)",
                 color: "var(--amber-bright)",
+                maxWidth: "100%",
+                overflowX: "auto",
+                whiteSpace: "nowrap",
               }}
             >
               {SDK_DATA.teams.install}
@@ -163,7 +167,7 @@ export const SdkSection: React.FC = () => {
             </a>
           </div>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "10px" }}>
+          <div className="sdk-cmds" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "10px" }}>
             {SDK_DATA.teams.commands.map((c) => (
               <div key={c.cmd} className="arch-node" style={{ textAlign: "left", background: "var(--bg-surface)" }}>
                 <div style={{ fontFamily: "var(--font-mono)", fontSize: "0.8rem", color: "var(--amber-bright)" }}>{c.cmd}</div>

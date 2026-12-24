@@ -159,7 +159,7 @@ npm install @openworkerai/harness-sdk`;
             <span>仓库目录剖析</span>
           </h3>
 
-          <div style={{ display: "grid", gridTemplateColumns: "240px 1fr", gap: "14px" }}>
+          <div className="dir-grid" style={{ display: "grid", gridTemplateColumns: "240px 1fr", gap: "14px" }}>
             {/* Tabs */}
             <div style={{ display: "flex", flexDirection: "column", gap: "5px" }}>
               {DEV_GUIDE.repoStructure.map((item, idx) => (

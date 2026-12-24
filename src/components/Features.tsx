@@ -64,6 +64,7 @@ export const Features: React.FC = () => {
             </div>
 
             <div
+              className="chip-grid"
               style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(3, 1fr)",
@@ -196,7 +197,7 @@ export const Features: React.FC = () => {
               </p>
             </div>
 
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "8px" }}>
+            <div className="tools-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "8px" }}>
               {filteredTools.map((t, idx) => (
                 <div
                   key={idx}

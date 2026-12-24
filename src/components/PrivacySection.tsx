@@ -27,7 +27,7 @@ export const PrivacySection: React.FC = () => {
           </p>
         </div>
 
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "20px" }}>
+        <div className="privacy-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "20px" }}>
           {PRIVACY_HIGHLIGHTS.map((item, idx) => (
             <div key={idx} className="card card-glow" style={{ padding: "24px", display: "flex", gap: "18px", alignItems: "flex-start", animation: `reveal-up var(--dur-slow) var(--ease-smooth) both`, animationDelay: `${idx * 0.08}s` }}>
               <div
@@ -71,7 +71,7 @@ export const PrivacySection: React.FC = () => {
             传统云端 SaaS AI 助手 vs OpenWorker 本地优先架构
           </h4>
 
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
+          <div className="compare-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
             <div style={{ padding: "18px", background: "var(--coral-bg)", borderRadius: "var(--r-sm)", border: "1px solid var(--coral-border)" }}>
               <div style={{ fontWeight: 700, color: "var(--coral)", marginBottom: "6px", fontSize: "0.92rem" }}>
                 ✕ 传统云端 SaaS 助手

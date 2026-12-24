@@ -85,7 +85,7 @@ export const Governance: React.FC = () => {
           <p style={{ fontSize: "0.88rem", color: "var(--text-secondary)", lineHeight: "1.65", maxWidth: "80ch" }}>
             {SANDBOX_NOTE.desc}
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "10px" }}>
+          <div className="platform-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "10px" }}>
             {SANDBOX_NOTE.platforms.map((p) => (
               <div
                 key={p.name}

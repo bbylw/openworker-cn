@@ -97,7 +97,7 @@ export const DownloadSection: React.FC = () => {
 
         {/* 3 Steps */}
         <div
-          className="card"
+          className="card steps-grid"
           style={{
             marginTop: "40px",
             padding: "28px",
